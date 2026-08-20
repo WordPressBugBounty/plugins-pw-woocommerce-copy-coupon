@@ -1,3 +1,6 @@
+= 1.42 =
+* Confirmed compatibility with WordPress 7.1.
+
 = 1.41 =
 * Confirmed compatibility with WordPress 7.0.
 
