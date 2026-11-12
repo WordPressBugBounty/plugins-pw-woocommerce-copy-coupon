@@ -1,3 +1,6 @@
+= 1.43 =
+* Confirmed compatibility with WooCommerce 11.3.
+
 = 1.42 =
 * Confirmed compatibility with WordPress 7.1.
 
