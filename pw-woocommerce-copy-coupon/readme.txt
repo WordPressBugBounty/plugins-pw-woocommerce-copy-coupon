@@ -5,7 +5,7 @@ Tags: woocommerce, copy coupon, coupons, duplicate, copy
 Requires at least: 4.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 1.44
+Stable tag: 1.45
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -28,6 +28,9 @@ PW WooCommerce Copy Coupon adds a Copy link to the default WooCommerce Coupon pa
 2. Activate the plugin through the 'Plugins' screen in WordPress.
 
 == Changelog ==
+
+= 1.45 =
+* Confirmed compatibility with WooCommerce 11.4.
 
 = 1.44 =
 * Confirmed compatibility with WordPress 7.2.
@@ -56,15 +59,12 @@ PW WooCommerce Copy Coupon adds a Copy link to the default WooCommerce Coupon pa
 = 1.36 =
 * Load translation files in the plugins_loaded event rather than init.
 
-= 1.35 =
-* Changed hook for loading translations file to avoid warning in WordPress 6.7.
-
 = Previous versions =
 * See changelog.txt
 
 == Upgrade Notice ==
 
-= 1.44 =
-* Confirmed compatibility with WordPress 7.2.
+= 1.45 =
+* Confirmed compatibility with WooCommerce 11.4.
 
 
